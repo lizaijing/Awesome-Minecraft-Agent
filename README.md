@@ -133,6 +133,7 @@ We propose generalist agent, **Optimus-3**, endowed with multidimensional capabi
 | [**MineRL Diamond 2021 Competition: Overview, Results, and Lessons Learned**](https://arxiv.org/abs/2202.10583) <br> | PMLR | 2022 | - | - |
 | [**Towards Solving Fuzzy Tasks with Human Feedback: A Retrospective of the MineRL BASALT 2022 Competition**](https://arxiv.org/abs/2303.13512) <br> | PMLR | 2023 | - | - |
 | [**BEDD: The MineRL BASALT Evaluation and Demonstrations Dataset for Training and Benchmarking Agents that Solve Fuzzy Tasks**](https://arxiv.org/abs/2312.02405) <br> | NeurIPS D&B | 2023 | [Github](https://github.com/minerllabs/basalt-benchmark) | - |
+| [**PLAICraft: Large-Scale Time-Aligned Vision-Speech-Action Dataset for Embodied AI**](https://arxiv.org/abs/2505.12707) <br> | Arxiv | 2025 | - | - |
 
 
 
