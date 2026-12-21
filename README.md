@@ -45,9 +45,7 @@ We propose generalist agent, **Optimus-3**, endowed with multidimensional capabi
   - [Social Simulation](#social-simulation)
 - [Benchmark](#benchmark)
 
-**Reading the tables.** The 127 works below are grouped by topic. A paper can appear in more than one section. Year follows the proceedings volume, journal issue or workshop year. For preprints and reports it follows the first public release. Competition years appear in the venue column when they differ from publication years.
 
-The Code column identifies partial releases, datasets and environments where appropriate. The Demo column also includes labeled project pages and instructions. A dash means no verified resource is listed here.
 
 ---
 
